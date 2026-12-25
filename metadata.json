@@ -1,0 +1,6 @@
+{
+  "name": "Amazon.sa Profit & Finance Tracker",
+  "description": "Financial profit, cost, settlement, and transaction analytics web app for Amazon Saudi Arabia FMCG sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
